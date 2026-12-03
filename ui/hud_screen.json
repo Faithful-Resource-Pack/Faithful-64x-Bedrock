@@ -1410,22 +1410,6 @@
       }
     ]
   },
-  "offhand_slot_piece": {
-    "type": "image",
-    "size": [
-      1,
-      1
-    ],
-    "texture": "textures/ui/hotbar_0",
-    "uv": [
-      0,
-      0
-    ],
-    "uv_size": [
-      1,
-      1
-    ]
-  },
   "offhand_slot_panel": {
     "type": "grid",
     "layer": 1,
@@ -1456,107 +1440,13 @@
           "controls": [
             {
               "offhand_slot_image": {
-                "type": "panel",
+                "type": "image",
+                "texture": "textures/ui/hotbar_offhand",
                 "size": [
-                  20,
+                  22,
                   22
                 ],
-                "layer": 1,
-                "alpha": 1,
-                "controls": [
-                  {
-                    "middle@hud.offhand_slot_piece": {
-                      "size": [
-                        20,
-                        20
-                      ],
-                      "uv": [
-                        0,
-                        1
-                      ],
-                      "uv_size": [
-                        20,
-                        20
-                      ]
-                    }
-                  },
-                  {
-                    "top@hud.offhand_slot_piece": {
-                      "size": [
-                        18,
-                        1
-                      ],
-                      "anchor_from": "top_middle",
-                      "anchor_to": "top_middle",
-                      "uv": [
-                        1,
-                        0
-                      ],
-                      "uv_size": [
-                        18,
-                        1
-                      ]
-                    }
-                  },
-                  {
-                    "bottom@hud.offhand_slot_piece": {
-                      "size": [
-                        18,
-                        1
-                      ],
-                      "anchor_from": "bottom_middle",
-                      "anchor_to": "bottom_middle",
-                      "uv": [
-                        1,
-                        21
-                      ],
-                      "uv_size": [
-                        18,
-                        1
-                      ]
-                    }
-                  },
-                  {
-                    "top_left_corner@hud.offhand_slot_piece": {
-                      "anchor_from": "top_left",
-                      "anchor_to": "top_left",
-                      "offset": [
-                        0,
-                        1
-                      ]
-                    }
-                  },
-                  {
-                    "top_right_corner@hud.offhand_slot_piece": {
-                      "anchor_from": "top_right",
-                      "anchor_to": "top_right",
-                      "offset": [
-                        0,
-                        1
-                      ]
-                    }
-                  },
-                  {
-                    "bottom_left_corner@hud.offhand_slot_piece": {
-                      "anchor_from": "bottom_left",
-                      "anchor_to": "bottom_left",
-                      "offset": [
-                        0,
-                        -1
-                      ]
-                    }
-                  },
-                  {
-                    "bottom_right_corner@hud.offhand_slot_piece": {
-                      "anchor_from": "bottom_right",
-                      "anchor_to": "bottom_right",
-                      "offset": [
-                        0,
-                        -1
-                      ]
-                    }
-                  }
-                ]
+                "layer": 1
               }
             },
             {
@@ -1675,26 +1565,22 @@
     ],
     "controls": [
       {
-        "offhand_cap@hud.hotbar_start_cap": {
-          "$cap_size": [
+        "offhand_cap@common.empty_panel": {
+          "size": [
             1,
-            18
-          ],
-          "anchor_from": "left_middle",
-          "anchor_to": "left_middle"
+            22
+          ]
         }
       },
       {
         "offhand_slot@hud.offhand_slot_panel": {}
       },
       {
-        "offhand_end_cap@hud.hotbar_end_cap": {
-          "$cap_size": [
+        "offhand_end_cap@common.empty_panel": {
+          "size": [
             1,
-            18
-          ],
-          "anchor_from": "left_middle",
-          "anchor_to": "left_middle"
+            22
+          ]
         }
       },
       {
